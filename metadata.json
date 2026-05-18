@@ -1,0 +1,6 @@
+{
+  "name": "APOST - AI Caption for Post",
+  "description": "Humanized AI Content Generator for products, services, and places. Optimized for FB, IG, TikTok, and YouTube with specialized GenZ 2026 tones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
